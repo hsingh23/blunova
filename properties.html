@@ -30,23 +30,6 @@
 
     <!-- Favicon -->
     <link rel="icon" href="./favicon.ico" type="image/x-icon" />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="./apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="./favicon-16x16.png"
-    />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
@@ -146,7 +129,7 @@
               "item": {
                 "@type": "House",
                 "name": "Chimney Ridge",
-                "description": "3-bedroom single-family rental near Knoxville amenities — comfortable layout and updated finishes",
+                "description": "4-bedroom single-family rental near Knoxville amenities — comfortable layout and updated finishes",
                 "url": "https://blunovainc.com/properties/chimney.html",
                 "image": "https://blunovainc.com/properties/images/2413%20Chimney%20Ridge%20Road/2413%20Chimney%20Ridge%20Road_Exterior_Aerial_Front.jpg",
                 "address": {
@@ -180,7 +163,6 @@
           "@type": "RealEstateAgent",
           "name": "Blunova Properties",
           "url": "https://blunovainc.com",
-          "telephone": "+1-615-555-0123",
           "email": "info@blunovainc.com",
           "address": {
             "@type": "PostalAddress",
@@ -485,90 +467,6 @@
         line-height: 1.8;
       }
 
-      /* Filters Section */
-      .filters-section {
-        background: var(--white);
-        padding: 2rem;
-        border-radius: var(--border-radius);
-        box-shadow: var(--shadow-md);
-        margin-bottom: 3rem;
-      }
-
-      .filters-header {
-        font-family: "Playfair Display", serif;
-        font-size: 1.25rem;
-        color: var(--primary-color);
-        margin-bottom: 1.5rem;
-        text-align: center;
-      }
-
-      .filters {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 1rem;
-      }
-
-      .filter-button {
-        background: var(--secondary-color);
-        border: 2px solid transparent;
-        padding: 0.75rem 1.5rem;
-        border-radius: 50px;
-        cursor: pointer;
-        transition: var(--transition);
-        font-weight: 500;
-        font-size: 0.95rem;
-        color: var(--text-color);
-        position: relative;
-        overflow: hidden;
-      }
-
-      .filter-button::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: -100%;
-        width: 100%;
-        height: 100%;
-        background: linear-gradient(
-          90deg,
-          transparent,
-          rgba(255, 255, 255, 0.4),
-          transparent
-        );
-        transition: left 0.5s;
-      }
-
-      .filter-button:hover::before {
-        left: 100%;
-      }
-
-      .filter-button:hover,
-      .filter-button.active {
-        background: linear-gradient(
-          135deg,
-          var(--primary-color),
-          var(--primary-light)
-        );
-        color: white;
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-md);
-      }
-
-      .filter-button .count {
-        background: var(--accent-color);
-        color: white;
-        padding: 0.2rem 0.5rem;
-        border-radius: 50px;
-        font-size: 0.8rem;
-        margin-left: 0.5rem;
-      }
-
-      .filter-button.active .count {
-        background: white;
-        color: var(--primary-color);
-      }
-
       /* Property List */
       .property-list {
         display: grid;
@@ -605,21 +503,6 @@
 
       .property-card:hover .property-image {
         transform: scale(1.05);
-      }
-
-      .property-badge {
-        position: absolute;
-        top: 1rem;
-        left: 1rem;
-        background: linear-gradient(135deg, var(--success-color), #38a169);
-        color: white;
-        padding: 0.4rem 1rem;
-        border-radius: 50px;
-        font-size: 0.8rem;
-        font-weight: 600;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-        box-shadow: var(--shadow-sm);
       }
 
       .property-price {
@@ -677,44 +560,6 @@
         line-height: 1.7;
       }
 
-      .property-features {
-        display: flex;
-        gap: 1.5rem;
-        margin-bottom: 1.5rem;
-        padding: 1rem 0;
-        border-top: 1px solid #e2e8f0;
-        border-bottom: 1px solid #e2e8f0;
-      }
-
-      .feature {
-        display: flex;
-        align-items: center;
-        gap: 0.4rem;
-        color: var(--text-color);
-        font-size: 0.9rem;
-        font-weight: 500;
-      }
-
-      .feature i {
-        color: var(--primary-light);
-      }
-
-      .property-amenities {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin-bottom: 1.5rem;
-      }
-
-      .amenity-tag {
-        background: var(--secondary-color);
-        color: var(--text-light);
-        padding: 0.3rem 0.75rem;
-        border-radius: 50px;
-        font-size: 0.8rem;
-        font-weight: 500;
-      }
-
       .cta-button {
         display: inline-flex;
         align-items: center;
@@ -752,26 +597,6 @@
 
       .cta-button:hover i {
         transform: translateX(5px);
-      }
-
-      /* No Results Message */
-      .no-results {
-        text-align: center;
-        padding: 4rem 2rem;
-        color: var(--text-light);
-      }
-
-      .no-results i {
-        font-size: 4rem;
-        color: var(--primary-light);
-        margin-bottom: 1rem;
-      }
-
-      .no-results h3 {
-        font-family: "Playfair Display", serif;
-        font-size: 1.5rem;
-        margin-bottom: 0.5rem;
-        color: var(--primary-color);
       }
 
       /* Footer */
@@ -944,11 +769,6 @@
           gap: 2rem;
         }
 
-        .property-features {
-          flex-wrap: wrap;
-          gap: 1rem;
-        }
-
         .footer-content {
           grid-template-columns: 1fr;
           gap: 2rem;
@@ -1056,70 +876,118 @@
           </p>
         </div>
 
-        <div class="filters-section">
-          <h3 class="filters-header">Filter by Location</h3>
-          <div class="footer-content">
-            <div class="footer-section footer-about">
-              <h3>About Blunova</h3>
-              <p>
-                Blunova Properties is dedicated to providing quality rental homes in Nashville, Tennessee. Our mission is to offer well-maintained, comfortable, and affordable single-family homes with professional management and responsive service.
+        <div class="property-list">
+          <article class="property-card">
+            <div class="property-image-container">
+              <img
+                class="property-image"
+                src="./properties/cherry-grove-images/Front.jpg"
+                alt="Cherry Grove rental in Knoxville, TN"
+                loading="lazy"
+              />
+              <div class="property-price">Contact <span>for pricing</span></div>
+            </div>
+            <div class="property-details">
+              <h3 class="property-title">Cherry Grove</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Knoxville, TN
               </p>
-            </div>
-            <div class="footer-section">
-              <h3>Contact</h3>
-              <div class="footer-contact-item">
-                <i class="fas fa-map-marker-alt"></i>
-                <span>Contact via email: <a href="mailto:info@blunovainc.com">info@blunovainc.com</a></span>
-              </div>
-              <div class="footer-contact-item">
-                <i class="fas fa-clock"></i>
-                <span>Office Hours:<br />Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: 10:00 AM - 4:00 PM<br />Sunday: Closed</span>
-              </div>
-            </div>
-            <div class="footer-section">
-              <h3>Quick Links</h3>
-              <ul class="footer-links">
-                <li><a href="./index.html">Home</a></li>
-                <li><a href="./about.html">About</a></li>
-                <li><a href="./contact.html">Contact</a></li>
-              </ul>
-            </div>
-          </div>
-                one of Knoxville's most sought-after neighborhoods. This
-                well-maintained property features 4 generously sized bedrooms,
-                perfect for families, professionals, or roommates looking for
-                quality living space.
+              <p class="property-description">
+                4 individual bedrooms for rent in a single-family home in Knoxville — spacious yard, updated kitchen, ideal for families
               </p>
-              <div class="property-features">
-                <span class="feature"
-                  ><i class="fas fa-bed"></i> 4 Bedrooms</span
-                >
-                <span class="feature"
-                  ><i class="fas fa-bath"></i> 2 Bathrooms</span
-                >
-                <span class="feature"><i class="fas fa-car"></i> Parking</span>
-              </div>
-              <div class="property-amenities">
-                <span class="amenity-tag">Central AC</span>
-                <span class="amenity-tag">Washer/Dryer</span>
-                <span class="amenity-tag">Pet Friendly</span>
-                <span class="amenity-tag">Quiet Street</span>
-              </div>
               <a
                 href="./properties/cherry-grove.html"
                 class="cta-button"
-                aria-label="View full details for Cherry Grove property"
+                aria-label="View full details for Cherry Grove"
               >
                 View Full Details <i class="fas fa-arrow-right"></i>
               </a>
             </div>
           </article>
-        </div>
 
-        <div class="no-results" style="display: none;">
-          <i class="fas fa-home"></i>
-          <h3>No Properties Found</h3>
-          <p>Try adjusting your filters to see more properties.</p>
+          <article class="property-card">
+            <div class="property-image-container">
+              <img
+                class="property-image"
+                src="./properties/images/5454%20Creekhead%20Cove%20Lane/5454%20Creekhead%20Cove%20Lane_Exterior_Front_Main.webp"
+                alt="Creekhead Cove rental in Knoxville, TN"
+                loading="lazy"
+              />
+              <div class="property-price">Contact <span>for pricing</span></div>
+            </div>
+            <div class="property-details">
+              <h3 class="property-title">Creekhead Cove</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Knoxville, TN
+              </p>
+              <p class="property-description">
+                4 individual bedrooms for rent in a single-family home in Knoxville — updated interiors and convenient location
+              </p>
+              <a
+                href="./properties/creekhead.html"
+                class="cta-button"
+                aria-label="View full details for Creekhead Cove"
+              >
+                View Full Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image-container">
+              <img
+                class="property-image"
+                src="./properties/images/2413%20Chimney%20Ridge%20Road/2413%20Chimney%20Ridge%20Road_Exterior_Aerial_Front.jpg"
+                alt="Chimney Ridge rental in Knoxville, TN"
+                loading="lazy"
+              />
+              <div class="property-price">Contact <span>for pricing</span></div>
+            </div>
+            <div class="property-details">
+              <h3 class="property-title">Chimney Ridge</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Knoxville, TN
+              </p>
+              <p class="property-description">
+                4 individual bedrooms for rent in a single-family home near Knoxville amenities — comfortable layout and updated finishes
+              </p>
+              <a
+                href="./properties/chimney.html"
+                class="cta-button"
+                aria-label="View full details for Chimney Ridge"
+              >
+                View Full Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image-container">
+              <img
+                class="property-image"
+                src="./properties/images/628%20Luttrell%20St%20%26%20510%203rd%20Ave/628%20Luttrell%20St_Exterior_White_House.jpg"
+                alt="Luttrell and 3rd rental in Knoxville, TN"
+                loading="lazy"
+              />
+              <div class="property-price">Contact <span>for pricing</span></div>
+            </div>
+            <div class="property-details">
+              <h3 class="property-title">Luttrell and 3rd</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Knoxville, TN
+              </p>
+              <p class="property-description">
+                Two 1‑bed and two 2‑bed apartments for rent in Knoxville — great for professionals and small families
+              </p>
+              <a
+                href="./properties/luttrell.html"
+                class="cta-button"
+                aria-label="View full details for Luttrell and 3rd"
+              >
+                View Full Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
         </div>
       </section>
     </main>
@@ -1181,11 +1049,6 @@
       </div>
       <div class="footer-bottom">
         <p>&copy; 2024 Blunova Properties. All rights reserved.</p>
-        <div class="footer-legal-links">
-          <a href="./privacy-policy.html">Privacy Policy</a>
-          <a href="./terms-of-service.html">Terms of Service</a>
-          <a href="./fair-housing.html">Fair Housing</a>
-        </div>
       </div>
     </footer>
 
@@ -1202,57 +1065,6 @@
           this.querySelector("i").classList.toggle("fa-bars");
           this.querySelector("i").classList.toggle("fa-times");
         });
-    </script>
-
-    <!-- Filter Functionality -->
-    <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        const filterButtons = document.querySelectorAll(".filter-button");
-        const propertyCards = document.querySelectorAll(".property-card");
-        const noResults = document.querySelector(".no-results");
-
-        filterButtons.forEach((button) => {
-          button.addEventListener("click", () => {
-            const filter = button.dataset.filter;
-
-            // Update active state
-            filterButtons.forEach((btn) => btn.classList.remove("active"));
-            button.classList.add("active");
-
-            let visibleCount = 0;
-
-            // Filter properties
-            propertyCards.forEach((card) => {
-              const location = card.dataset.location.toLowerCase();
-              if (filter === "all" || location === filter) {
-                card.style.display = "block";
-                card.classList.remove("hidden");
-                visibleCount++;
-              } else {
-                card.style.display = "none";
-                card.classList.add("hidden");
-              }
-            });
-
-            // Show/hide no results message
-            if (visibleCount === 0) {
-              noResults.style.display = "block";
-            } else {
-              noResults.style.display = "none";
-            }
-
-            // Re-trigger animations for visible cards
-            propertyCards.forEach((card, index) => {
-              if (!card.classList.contains("hidden")) {
-                card.style.animation = "none";
-                setTimeout(() => {
-                  card.style.animation = "";
-                }, index * 100);
-              }
-            });
-          });
-        });
-      });
     </script>
   </body>
 </html>

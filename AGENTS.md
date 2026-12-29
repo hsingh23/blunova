@@ -16,7 +16,11 @@ git push origin main
 npx prettier --check index.html        # formatting convention is Prettier-style, ~2-space indent
 ```
 
-There are no tests, no linters, and no build step in the repo. Verification is visual: serve the folder and click through the eight pages (home, about, contact, properties hub, four property pages).
+```bash
+node --test tests/*.test.mjs   # broken links, structured data, contact form filter (Node 22+)
+```
+
+There are no linters and no build step in the repo. Beyond the tests, verification is visual: serve the folder and click through the eight pages (home, about, contact, properties hub, four property pages).
 
 ## Architecture map
 
@@ -37,8 +41,8 @@ There are no tests, no linters, and no build step in the repo. Verification is v
 ## Gotchas
 
 - **Never rename or merge `blunova-*.json` files casually** — they are the Mavo storage for live pages; the HTML binds by app name and property keys.
-- **Footer/nav links to `apply.html`, `faq.html`, `maintenance.html`, `tenant-portal.html`, `privacy-policy.html`, `terms-of-service.html`, `fair-housing.html` do not exist in the repo** — they are placeholders/dead links. Also watch for `href="[link]"` (unbound Mavo placeholder) in markup.
-- **`apple-touch-icon.png` / `favicon-32x32.png` / `favicon-16x16.png` are referenced in `index.html` but missing** from the repo.
+- Watch for `href="[link]"` (unbound Mavo placeholder) in markup.
+- `properties.html` is plain HTML, not Mavo: when a listing changes in `blunova-home.json`, change its card there too.
 - **The about page's Mavo app (`blunovaAbout-bup3s7`) has no tracked JSON file** — its saves may create one; check before rebinding.
 - A web-components rebuild of Cherry Grove was tried and reverted (2024); the codebase intentionally stays plain HTML + Mavo.
 - The 2024→2025 history contains three intentionally empty commits (Mavo saves that produced no diff).
