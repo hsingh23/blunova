@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Primary Meta Tags -->
-    <title>Contact Us | Blunova Properties - Nashville, TN Rentals</title>
+    <title>Contact Us | Blunova Properties - Knoxville, TN Rentals</title>
     <meta
       name="title"
-      content="Contact Us | Blunova Properties - Nashville, TN Rentals"
+      content="Contact Us | Blunova Properties - Knoxville, TN Rentals"
     />
     <meta
       name="description"
@@ -28,7 +28,7 @@
     <!-- Open Graph / Facebook -->
     <meta
       property="og:title"
-      content="Contact Us | Blunova Properties - Nashville, TN Rentals"
+      content="Contact Us | Blunova Properties - Knoxville, TN Rentals"
     />
     <meta
       property="og:description"
@@ -38,7 +38,7 @@
     <!-- Twitter -->
     <meta
       name="twitter:title"
-      content="Contact Us | Blunova Properties - Nashville, TN Rentals"
+      content="Contact Us | Blunova Properties - Knoxville, TN Rentals"
     />
     <meta
       name="twitter:description"
@@ -47,9 +47,9 @@
 
     <!-- Geographic Meta Tags -->
     <meta name="geo.region" content="US-TN" />
-    <meta name="geo.placename" content="Nashville" />
-    <meta name="geo.position" content="36.1627;-86.7816" />
-    <meta name="ICBM" content="36.1627, -86.7816" />
+    <meta name="geo.placename" content="Knoxville" />
+    <meta name="geo.position" content="35.9606;-83.9207" />
+    <meta name="ICBM" content="35.9606, -83.9207" />
 
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
@@ -57,7 +57,7 @@
         "@context": "https://schema.org",
         "@type": "ContactPage",
         "name": "Contact Blunova Properties",
-        "description": "Contact page for Blunova Properties rental inquiries in Nashville, Tennessee",
+        "description": "Contact page for Blunova Properties rental inquiries in Knoxville, Tennessee",
         "url": "https://blunovainc.com/contact.html",
         "mainEntity": {
           "@type": "RealEstateAgent",
@@ -66,14 +66,14 @@
           "email": "info@blunovainc.com",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Nashville",
+            "addressLocality": "Knoxville",
             "addressRegion": "TN",
             "addressCountry": "US"
           },
           "geo": {
             "@type": "GeoCoordinates",
-            "latitude": "36.1627",
-            "longitude": "-86.7816"
+            "latitude": "35.9606",
+            "longitude": "-83.9207"
           },
           "openingHoursSpecification": [
             {
@@ -93,12 +93,6 @@
               "dayOfWeek": ["Saturday"],
               "opens": "10:00",
               "closes": "16:00"
-            },
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Sunday"],
-              "opens": "Closed",
-              "closes": "Closed"
             }
           ]
         }
@@ -749,51 +743,6 @@
         margin-right: 0.25rem;
       }
 
-      /* Map Section */
-      .map-section {
-        padding: 0 2rem 4rem;
-        max-width: 1200px;
-        margin: 0 auto;
-        display: none;
-      }
-
-      .map-section h2 {
-        font-family: "Playfair Display", serif;
-        font-size: 1.75rem;
-        color: var(--primary-color);
-        margin-bottom: 1.5rem;
-        text-align: center;
-      }
-
-      .map-container {
-        height: 400px;
-        width: 100%;
-        background-color: #e2e8f0;
-        border-radius: var(--border-radius);
-        overflow: hidden;
-        box-shadow: var(--shadow-md);
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
-
-      .map-container iframe {
-        width: 100%;
-        height: 100%;
-        border: none;
-      }
-
-      .map-placeholder {
-        text-align: center;
-        color: var(--text-light);
-      }
-
-      .map-placeholder i {
-        font-size: 3rem;
-        margin-bottom: 1rem;
-        color: var(--primary-light);
-      }
-
       /* FAQ Section */
       .faq-section {
         background: var(--white);
@@ -1266,6 +1215,15 @@
                     <option value="cherry-grove">
                       Cherry Grove - Knoxville, TN
                     </option>
+                    <option value="creekhead-cove">
+                      Creekhead Cove - Knoxville, TN
+                    </option>
+                    <option value="chimney-ridge">
+                      Chimney Ridge - Knoxville, TN
+                    </option>
+                    <option value="luttrell">
+                      Luttrell and 3rd - Knoxville, TN
+                    </option>
                     <option value="other">Other / Not Sure</option>
                   </select>
                 </div>
@@ -1287,28 +1245,17 @@
                 <button type="submit" class="submit-btn">
                   <i class="fas fa-paper-plane"></i> Send Message
                 </button>
+                <p id="spam-notice" role="alert" hidden>
+                  This looks like an advertisement, so it wasn't sent. If we got
+                  that wrong, please email
+                  <a href="mailto:info@blunovainc.com">info@blunovainc.com</a>.
+                </p>
               </form>
             </form-wrapper>
 
             <p class="form-note">
               <i class="fas fa-shield-alt"></i> Your information is secure and
               will never be shared with third parties.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Map Section -->
-      <section class="map-section" aria-label="Location map">
-        <h2>Find Us in Knoxville</h2>
-        <div class="map-container">
-          <!-- Replace with actual Google Maps embed or keep placeholder -->
-          <div class="map-placeholder">
-            <i class="fas fa-map-marked-alt"></i>
-            <p>
-              Interactive map coming soon<br /><small
-                >Serving the greater Knoxville, TN area</small
-              >
             </p>
           </div>
         </div>
@@ -1394,17 +1341,14 @@
           </div>
           <div class="footer-contact-item">
             <i class="fas fa-clock"></i>
-            <span>Mon–Fri: 9AM – 5PM</span>
+            <span
+              >Mon-Fri: 9AM - 6PM<br />Sat: 10AM - 4PM<br />Sunday: Closed</span
+            >
           </div>
         </div>
       </div>
       <div class="footer-bottom">
         <p>&copy; 2024 Blunova Properties. All rights reserved.</p>
-        <div class="footer-legal-links">
-          <a href="./privacy-policy.html">Privacy Policy</a>
-          <a href="./terms-of-service.html">Terms of Service</a>
-          <a href="./fair-housing.html">Fair Housing</a>
-        </div>
       </div>
     </footer>
 
@@ -1434,10 +1378,8 @@
               if (!messageInput) return;
 
               const message = messageInput.value.toLowerCase();
-              const spamKeywords = [
+              const spamPhrases = [
                 "pay per click",
-                "ppc",
-                "seo",
                 "thousands of clicks",
                 "keyword targeted",
                 "google's 1st page",
@@ -1447,20 +1389,18 @@
                 "banner technology",
                 "targeted visitors",
                 "search engine results",
-                "investment",
-                "marketing",
-                "optimization",
               ];
 
-              const isSpam = spamKeywords.some((keyword) =>
-                message.includes(keyword)
-              );
+              const isSpam =
+                /\b(seo|ppc)\b/.test(message) ||
+                spamPhrases.some((phrase) => message.includes(phrase));
+
+              document.getElementById("spam-notice").hidden = !isSpam;
 
               if (isSpam) {
                 e.preventDefault();
                 e.stopPropagation();
                 e.stopImmediatePropagation();
-                return false;
               }
             },
             true
